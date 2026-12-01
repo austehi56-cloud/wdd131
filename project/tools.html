@@ -28,6 +28,7 @@
 
     <main>
         <h1>Tools & Free Resources</h1>
+        <img src="images/tools.webp" alt="Budgeting illustration" width="650" height="250" loading="lazy">
         <p>Put what you have learned into practice with our interactive budget calculator and curated list of free
             personal finance tools.</p>
 
@@ -73,7 +74,11 @@
     <footer>
         <p>&copy; 2026 Austehi Smart Money. Educational content for personal finance beginners.</p>
     </footer>
-    <script src="script.js"></script>
+    <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+    document.getElementById("lastModified").textContent = "Last Modification: " + document.lastModified;
+    </script>
+    </body>
 </body>
 
 </html>
